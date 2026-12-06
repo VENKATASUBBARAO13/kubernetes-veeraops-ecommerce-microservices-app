@@ -16,7 +16,7 @@ spec:
     spec:
       containers:
       - name: earphones
-        image: 239109941322.dkr.ecr.us-east-1.amazonaws.com/shopping-site-earphones:6111e0614df0b1f5400f5719bc339e11492ea39f
+        image: 767397779454.dkr.ecr.us-east-1.amazonaws.com/shopping-site-earphones:f429d70eecf93ebca98f9f9351cd5e8fb9e4192a
         ports:
         - containerPort: 80
 ---
